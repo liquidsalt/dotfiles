@@ -1,27 +1,27 @@
 { pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
-    helium         # web browser
+    helium            # web browser
 
-    kitty          # terminal emulator
-    nautilus       # file manager
-    varia          # download manager
-    loupe          # image viewer
-    drawing        # test image viewer
-    celluloid      # video viewer
+    kitty             # terminal emulator
+    nautilus          # file manager
+    varia             # download manager
+    loupe             # image viewer
+    drawing           # test image viewer
+    celluloid         # video viewer
 
-    awww           # still wallpaper manager
-    mpvpaper       # video wallpaper manager
+    awww              # still wallpaper manager
+    mpvpaper          # video wallpaper manager
 
-    spotify        # music player
-    vesktop        # discord + vencord
-    signal-desktop # messaging
+    spotify           # music player
+    vesktop           # discord + vencord
+    deltachat-desktop # messaging
 
-    blender        # 3d modeling
-    libresprite    # pixel art editor
+    blender           # 3d modeling
+    libresprite       # pixel art editor
 
-    obsidian       # notes
-    anki           # flashcards
+    obsidian          # notes
+    anki              # flashcards
 
     # heroic game launcher
     (heroic.override {
