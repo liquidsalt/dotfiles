@@ -13,4 +13,8 @@
   programs.nix-ld.enable = true;
 
   system.stateVersion = "26.05";
+
+  nixpkgs.config.permittedInsecurePackages = [
+    "electron-41.10.7"
+  ];
 }
