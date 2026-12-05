@@ -10,6 +10,8 @@
 
     # Build Tools
     unstable.xmake # c/c++
+    cmake          # c/c++
+    gnumake       # c/c++
     cargo          # rust
     uv             # python
 
