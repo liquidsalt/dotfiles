@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
   nixpkgs.config.allowUnfree = true;
   nix.settings.experimental-features = [ "flakes" "nix-command" ];
@@ -11,6 +11,15 @@
   };
 
   programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [
+    libxcb
+    libx11
+    libxext
+    libxrender
+    libxft
+    fontconfig
+    freetype
+  ];
 
   system.stateVersion = "26.05";
 
