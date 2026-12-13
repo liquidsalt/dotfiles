@@ -51,6 +51,7 @@
     ryubing          # switch
     cemu             # wii u
     unstable.shadps4 # ps4
+    pcsx2            # ps2
 
     # Office Suite
     libreoffice
