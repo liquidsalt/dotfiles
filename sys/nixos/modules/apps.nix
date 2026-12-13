@@ -23,6 +23,10 @@
     obsidian          # notes
     anki              # flashcards
 
+    # Game Perf Monitoring
+    mangohud
+    goverlay
+
     # heroic game launcher
     (heroic.override {
       extraPkgs = pkgs': [
@@ -63,11 +67,8 @@
   environment.etc."chromium/policies/managed".source = "/var/lib/dotfiles/helium-policy";
 
   # Gaming
+  users.users.commander.extraGroups = [ "gamemode" ];
   programs.gamemode.enable  = true;
-  programs.gamescope.enable = true;
+  programs.steam.enable = true;
 
-  programs.steam = {
-    enable = true;
-    gamescopeSession.enable = true;
-  };
 }
