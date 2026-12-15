@@ -2,7 +2,6 @@
 {
   environment.systemPackages = with pkgs; [
     helium            # web browser
-
     kitty             # terminal emulator
     nautilus          # file manager
     varia             # download manager
@@ -59,8 +58,9 @@
     hunspellDicts.en-us
     hunspellDicts.fr-moderne
 
-    # Temporary
+    # testing stuff
     chezmoi
+    wayle
   ];
 
   # Helium only installs extensions from a root policy, the applied profile puts its own in this folder
@@ -72,4 +72,6 @@
   programs.gamemode.enable  = true;
   programs.steam.enable = true;
 
+  # testing stuff
+  # ...
 }
