@@ -35,6 +35,6 @@
 
     # Tools
     tokei
-    opencode
+    unstable.opencode
   ];
 }
