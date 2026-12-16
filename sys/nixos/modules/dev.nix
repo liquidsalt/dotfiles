@@ -35,5 +35,6 @@
 
     # Tools
     tokei
+    opencode
   ];
 }
