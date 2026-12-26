@@ -13,7 +13,7 @@
     mpvpaper          # video wallpaper manager
 
     spotify           # music player
-    vesktop           # discord + vencord
+    unstable.vesktop           # discord + vencord
     deltachat-desktop # messaging
 
     blender           # 3d modeling
